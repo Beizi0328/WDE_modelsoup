@@ -1,0 +1,6 @@
+opt_ensemble:
+  seed: 499549387
+  maxiter: 45
+  lr1: 0.02
+  lr2: 0.005
+  switch_point: 2
